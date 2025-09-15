@@ -1,0 +1,4 @@
+student_id,name,class,performance_history
+S101,Priya Sharma,10,"{""Quadratic Equations"": {""attempts"": 8, ""correct_first_try"": 2, ""avg_attempts_to_solve"": 2.5}, ""Linear Equations"": {""attempts"": 10, ""correct_first_try"": 8, ""avg_attempts_to_solve"": 1.2}}"
+S102,Rohan Verma,10,"{}"
+S103,Anjali Singh,10,"{""Quadratic Equations"": {""attempts"": 12, ""correct_first_try"": 7, ""avg_attempts_to_solve"": 1.8}, ""Linear Equations"": {""attempts"": 9, ""correct_first_try"": 6, ""avg_attempts_to_solve"": 1.5}}"

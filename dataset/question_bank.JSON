@@ -1,0 +1,62 @@
+[
+  {
+    "id": "QE001",
+    "topic": "Quadratic Equations",
+    "difficulty": "Easy",
+    "question": "Find the roots of the quadratic equation x^2 - 5x + 6 = 0 by factoring.",
+    "solution_steps": [
+      "x^2 - 5x + 6 = 0",
+      "x^2 - 2x - 3x + 6 = 0",
+      "x(x - 2) - 3(x - 2) = 0",
+      "(x - 2)(x - 3) = 0",
+      "x = 2 or x = 3"
+    ],
+    "final_answer": "x = 2, 3"
+  },
+  {
+    "id": "QE002",
+    "topic": "Quadratic Equations",
+    "difficulty": "Medium",
+    "question": "Solve the equation 2x^2 + x - 4 = 0 using the quadratic formula.",
+    "solution_steps": [
+      "2x^2 + 1x - 4 = 0",
+      "a=2, b=1, c=-4",
+      "x = (-b ± sqrt(b^2 - 4ac)) / 2a",
+      "x = (-1 ± sqrt(1^2 - 4(2)(-4))) / 2(2)",
+      "x = (-1 ± sqrt(1 + 32)) / 4",
+      "x = (-1 ± sqrt(33)) / 4"
+    ],
+    "final_answer": "x = (-1 ± sqrt(33))/4"
+  },
+  {
+    "id": "LE001",
+    "topic": "Linear Equations in two variables",
+    "difficulty": "Easy",
+    "question": "Solve the following system of equations:\n1) x + y = 14\n2) x - y = 4",
+    "solution_steps": [
+      "x + y = 14",
+      "x - y = 4",
+      "2x = 18",
+      "x = 9",
+      "9 + y = 14",
+      "y = 5"
+    ],
+    "final_answer": "x = 9, y = 5"
+  },
+  {
+    "id": "LE002",
+    "topic": "Linear Equations in two variables",
+    "difficulty": "Medium",
+    "question": "A father is three times as old as his son. In 12 years, he will be twice as old as his son. Find their present ages.",
+    "solution_steps": [
+      "F = 3S",
+      "F + 12 = 2(S + 12)",
+      "3S + 12 = 2(S + 12)",
+      "3S + 12 = 2S + 24",
+      "S = 12",
+      "F = 3 * 12",
+      "F = 36"
+    ],
+    "final_answer": "Father is 36, Son is 12"
+  }
+]
